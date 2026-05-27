@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1779689769 source:c:\users\administrator\desktop\student_rehabilitation_system\student_rehabilitation_system-abdul81685\main.cpp
+	<iostream>
+	"RehabManager.h"
+
+1779689769 c:\users\administrator\desktop\student_rehabilitation_system\student_rehabilitation_system-abdul81685\include\rehabmanager.h
+	"Student.h"
+	"RehabSession.h"
+	<vector>
+
+1779689769 c:\users\administrator\desktop\student_rehabilitation_system\student_rehabilitation_system-abdul81685\include\student.h
+	<string>
+
+1779689769 c:\users\administrator\desktop\student_rehabilitation_system\student_rehabilitation_system-abdul81685\include\rehabsession.h
+	<string>
+
+1779689769 source:c:\users\administrator\desktop\student_rehabilitation_system\student_rehabilitation_system-abdul81685\src\rehabmanager.cpp
+	"RehabManager.h"
+	<iostream>
+
+1779689769 source:c:\users\administrator\desktop\student_rehabilitation_system\student_rehabilitation_system-abdul81685\src\rehabsession.cpp
+	"RehabSession.h"
+	<iostream>
+
+1779689769 source:c:\users\administrator\desktop\student_rehabilitation_system\student_rehabilitation_system-abdul81685\src\student.cpp
+	"Student.h"
+	<iostream>
+
